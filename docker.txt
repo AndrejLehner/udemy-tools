@@ -1,0 +1,2 @@
+cd %USERPROFILE%\Desktop
+docker run --rm -v "%CD%:/out" sirnarsh/udemy-export "7FE7ePD0znybDZ5LQNl/LGsOIRbkBFvE0yXS9Zl8l3Y:nxwdziMXpNY8FddGFX+5ws1tzPgY/YTIhg5BvjQX+5k"
